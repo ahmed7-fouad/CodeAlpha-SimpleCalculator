@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+:root{
+    --mainScreenColor:#2a2e37;
+    --mainButtonsIconsColor:#c45ae2;
+    --mainButtonsColor:#303744;
+}
+body{
+    height:100vh;
+    display: flex;
+    align-items: center;
+    background-image: radial-gradient(circle, rgba(249, 178, 92, 0.91), #f95ca6);
+}
+#simpleCalculator{
+    width:500px;
+    height:660px;
+    background-color: gray;
+    border-radius:17px;
+    -webkit-border-radius:17px;
+    -moz-border-radius:17px;
+    -ms-border-radius:17px;
+    -o-border-radius:17px;
+    overflow:hidden;
+    margin-inline:auto;
+}
+#simpleCalculator .main-screen{
+    width:100%;
+    height:250px;
+    background-color: var(--mainScreenColor);
+    color:white;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding:40px 40px;
+    font-size:5rem;
+    position: relative;
+}
+#simpleCalculator .main-screen .operations{
+position: absolute;
+font-size:37px;
+top:20%;
+opacity:0.5;
+}
+#simpleCalculator .control-input-unit{
+    width:100%;
+    height:410px;
+    background-color:var(--mainScreenColor);
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows:repeat(5,1fr);
+    gap:4px;
+}
+#simpleCalculator .control-input-unit > section{
+    background-color: var(--mainButtonsColor);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:whitesmoke;
+    font-size:21px;
+    font-weight:500;
+    cursor:pointer;
+    transition:0.1s linear filter;
+    -webkit-transition:0.1s linear filter;
+    -moz-transition:0.1s linear filter;
+    -ms-transition:0.1s linear filter;
+    -o-transition:0.1s linear filter;
+}
+#simpleCalculator .control-input-unit > section:hover{
+    filter:contrast(100);
+    -webkit-filter:contrast(100);
+}
+.equal{
+    grid-row:span 2;
+}
+#simpleCalculator .control-input-unit > section.vilot{
+    background-color: var(--mainButtonsIconsColor);;
+}
+#simpleCalculator .control-input-unit > section:nth-child(1){
+ color: var(--mainButtonsIconsColor);
+}
+#simpleCalculator .control-input-unit > section:nth-child(2){
+ color: var(--mainButtonsIconsColor);
+}
+#simpleCalculator .control-input-unit > section:nth-child(3){
+ color: var(--mainButtonsIconsColor);
+}
